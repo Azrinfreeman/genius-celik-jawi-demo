@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#111827">
+  <title>Genius Jawi Adventure</title>
+  <link rel="icon" type="image/png" href="assets/app-logo-256.png">
+  <link rel="apple-touch-icon" href="assets/app-logo-256.png">
+  <link rel="preload" href="assets/fonts/NotoNaskhArabic-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/styles.css?v=202609277">
+  <link rel="stylesheet" href="css/game-ui.css?v=202609277">
+  <link rel="stylesheet" href="css/game-world-v2.css?v=202609277">
+</head>
+<body>
+  <div class="orientation-warning" aria-hidden="true">
+    <div class="phone-icon" aria-hidden="true"></div>
+    <h2>Sila Putar Peranti Anda</h2>
+    <p>Sila gunakan mod landskap untuk pengalaman pembelajaran Jawi yang terbaik.</p>
+    <p style="font-size: 0.95rem; margin-top: 10px; color: #94a3b8;">Please rotate your device to landscape mode for the best learning experience.</p>
+  </div>
+  <main id="app" class="app-shell" aria-live="polite"></main>
+
+  <script src="js/game-data.js?v=202609277"></script>
+  <script src="js/storage.js?v=202609277"></script>
+  <script src="js/pronunciation.js?v=202609277"></script>
+  <script src="js/config.js?v=202609277"></script>
+  <script src="js/online-client.js?v=202609277"></script>
+  <script src="js/app.js?v=202609277"></script>
+  <script>
+    // Web build only: offline cache and install manifest. Skipped inside the Android WebView.
+    if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol) && !/androidplatform\.net$/.test(location.hostname)) {
+      const manifest = document.createElement("link");
+      manifest.rel = "manifest";
+      manifest.href = "manifest.webmanifest";
+      document.head.appendChild(manifest);
+      window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+    }
+  </script>
+</body>
+</html>

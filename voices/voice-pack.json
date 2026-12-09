@@ -1,0 +1,32 @@
+{
+  "locale": "ms-MY",
+  "format": "mp3",
+  "recording_guidelines": [
+    "Record one clear Malay pronunciation per word.",
+    "Leave a short pause before and after the word.",
+    "Keep the microphone distance and volume consistent.",
+    "Save files with the exact names listed below."
+  ],
+  "words": [
+    { "id": "father", "roman": "abu", "file": "abu.mp3", "status": "recorded" },
+    { "id": "mother", "roman": "ibu", "file": "ibu.mp3", "status": "recorded" },
+    { "id": "sibling", "roman": "adik", "file": "adik.mp3", "status": "recorded" },
+    { "id": "older-brother", "roman": "abang", "file": "abang.mp3", "status": "recorded" },
+    { "id": "book", "roman": "buku", "file": "buku.mp3", "status": "recorded" },
+    { "id": "read", "roman": "baca", "file": "baca.mp3", "status": "recorded" },
+    { "id": "class", "roman": "kelas", "file": "kelas.mp3", "status": "recorded" },
+    { "id": "ball", "roman": "bola", "file": "bola.mp3", "status": "recorded" },
+    { "id": "play", "roman": "main", "file": "main.mp3", "status": "recorded" },
+    { "id": "run", "roman": "lari", "file": "lari.mp3", "status": "recorded" },
+    { "id": "house", "roman": "rumah", "file": "rumah.mp3", "status": "recorded" },
+    { "id": "door", "roman": "pintu", "file": "pintu.mp3", "status": "recorded" },
+    { "id": "chair", "roman": "kerusi", "file": "kerusi.mp3", "status": "recorded" },
+    { "id": "rice", "roman": "nasi", "file": "nasi.mp3", "status": "recorded" },
+    { "id": "eat", "roman": "makan", "file": "makan.mp3", "status": "recorded" },
+    { "id": "cat", "roman": "kucing", "file": "kucing.mp3", "status": "recorded" },
+    { "id": "fish", "roman": "ikan", "file": "ikan.mp3", "status": "recorded" },
+    { "id": "bird", "roman": "burung", "file": "burung.mp3", "status": "recorded" },
+    { "id": "cow", "roman": "lembu", "file": "lembu.mp3", "status": "recorded" },
+    { "id": "rabbit", "roman": "arnab", "file": "arnab.mp3", "status": "recorded" }
+  ]
+}

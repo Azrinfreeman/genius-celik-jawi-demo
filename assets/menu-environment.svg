@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="title">
+  <title id="title">Colorful kids Jawi garden classroom</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ee9ff"/>
+      <stop offset="1" stop-color="#eafcff"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a7f88b"/>
+      <stop offset="1" stop-color="#49c878"/>
+    </linearGradient>
+    <linearGradient id="board" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dff4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="420" rx="22" fill="url(#sky)"/>
+  <circle cx="98" cy="76" r="42" fill="#ffd748" stroke="#172033" stroke-width="7"/>
+  <path d="M0 278 C130 220 230 278 350 232 C480 183 558 258 680 218 C765 190 835 210 900 174 V420 H0 Z" fill="#8ce981" stroke="#172033" stroke-width="7"/>
+  <path d="M0 326 C172 282 300 340 450 296 C612 248 748 296 900 250 V420 H0 Z" fill="url(#grass)" stroke="#172033" stroke-width="7"/>
+  <path d="M625 74 C695 15 810 15 875 86" fill="none" stroke="#ff6f8e" stroke-width="18" stroke-linecap="round"/>
+  <path d="M642 95 C703 48 802 48 858 105" fill="none" stroke="#ffd748" stroke-width="14" stroke-linecap="round"/>
+  <path d="M663 113 C715 82 785 82 835 119" fill="none" stroke="#2d7ff9" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#ffffff" stroke="#172033" stroke-width="6">
+    <path d="M226 82 c28-34 88-25 101 18 c34-6 59 18 59 47 c0 32-25 54-58 54 H215 c-34 0-60-23-60-54 c0-33 28-57 71-65z"/>
+    <path d="M551 126 c23-27 71-20 81 14 c27-4 49 15 49 38 c0 26-21 44-47 44 h-91 c-27 0-49-18-49-44 c0-25 21-45 57-52z"/>
+  </g>
+  <g transform="translate(86 154)">
+    <rect x="0" y="0" width="348" height="202" rx="16" fill="#172033"/>
+    <rect x="16" y="16" width="316" height="154" rx="10" fill="url(#board)"/>
+    <rect x="56" y="55" width="82" height="82" rx="8" fill="#fff0ad" stroke="#172033" stroke-width="6"/>
+    <rect x="180" y="55" width="82" height="82" rx="8" fill="#dfffe7" stroke="#172033" stroke-width="6"/>
+    <text x="97" y="119" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, serif" font-size="70" font-weight="700" fill="#172033">ا</text>
+    <text x="221" y="119" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, serif" font-size="70" font-weight="700" fill="#172033">ب</text>
+    <rect x="96" y="178" width="154" height="18" rx="9" fill="#ff9f2f" stroke="#172033" stroke-width="6"/>
+  </g>
+  <g transform="translate(520 208)">
+    <path d="M83 9 L152 54 V166 H14 V54 Z" fill="#fffaf0" stroke="#172033" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M4 59 L83 0 L162 59" fill="none" stroke="#ff6f8e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="56" y="94" width="52" height="72" rx="8" fill="#6bd8ff" stroke="#172033" stroke-width="6"/>
+    <circle cx="97" cy="130" r="5" fill="#172033"/>
+  </g>
+  <g transform="translate(698 235)">
+    <rect x="0" y="48" width="74" height="74" rx="10" fill="#ffd748" stroke="#172033" stroke-width="7"/>
+    <rect x="84" y="19" width="74" height="103" rx="10" fill="#ff8fab" stroke="#172033" stroke-width="7"/>
+    <rect x="168" y="0" width="74" height="122" rx="10" fill="#7ee58d" stroke="#172033" stroke-width="7"/>
+    <text x="37" y="104" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, serif" font-size="52" font-weight="700" fill="#172033">ت</text>
+    <text x="121" y="88" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, serif" font-size="52" font-weight="700" fill="#172033">ج</text>
+    <text x="205" y="74" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, serif" font-size="52" font-weight="700" fill="#172033">م</text>
+  </g>
+  <g fill="#ffffff" stroke="#172033" stroke-width="6">
+    <circle cx="96" cy="340" r="16"/>
+    <circle cx="146" cy="320" r="11"/>
+    <circle cx="467" cy="340" r="13"/>
+    <circle cx="838" cy="360" r="15"/>
+  </g>
+</svg>

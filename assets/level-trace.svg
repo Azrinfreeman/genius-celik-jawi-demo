@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190" role="img" aria-labelledby="title">
+  <title id="title">Jawi tracing tablet tile</title>
+  <defs>
+    <linearGradient id="pad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf0"/>
+      <stop offset="1" stop-color="#ffe8a3"/>
+    </linearGradient>
+    <linearGradient id="pen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7ee58d"/>
+      <stop offset="1" stop-color="#21b96b"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="16" width="224" height="158" rx="16" fill="#172033"/>
+  <rect x="33" y="31" width="194" height="128" rx="10" fill="url(#pad)"/>
+  <path d="M55 62 H204 M55 94 H204 M55 126 H204" stroke="#ffd748" stroke-width="4" stroke-linecap="round"/>
+  <text x="108" y="133" text-anchor="middle" font-family="Noto Naskh Arabic, Arial, serif" font-size="90" font-weight="700" fill="#2d7ff9" opacity="0.28">ب</text>
+  <path d="M63 126 C82 82 125 68 163 91 C178 100 188 112 202 118" fill="none" stroke="#172033" stroke-width="9" stroke-linecap="round" stroke-dasharray="2 17"/>
+  <path d="M154 58 L205 109 L150 151 L105 155 L118 112 Z" fill="#ffffff" stroke="#172033" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M154 58 L205 109 L219 87 L176 43 Z" fill="url(#pen)" stroke="#172033" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M105 155 L118 112 L150 151 Z" fill="#ff6f8e" stroke="#172033" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="45" y="42" width="18" height="18" rx="5" fill="#6bd8ff" stroke="#172033" stroke-width="4"/>
+</svg>

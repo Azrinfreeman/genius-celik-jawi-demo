@@ -1,0 +1,16 @@
+{
+  "name": "Genius Jawi Adventure",
+  "short_name": "Genius Jawi",
+  "description": "Belajar huruf Jawi melalui pengembaraan di Kampung Jawi.",
+  "lang": "ms",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#111827",
+  "theme_color": "#111827",
+  "icons": [
+    { "src": "assets/app-logo-256.png", "sizes": "256x256", "type": "image/png" },
+    { "src": "assets/app-logo.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" }
+  ]
+}
