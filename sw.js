@@ -1,12 +1,13 @@
 // Offline support for the web build (not used inside the Android APK).
 // The app shell is pre-cached; images and voices are cached the first time they play.
-const CACHE = "genius-jawi-v7";
+const CACHE = "genius-jawi-v8";
 const APP_SHELL = [
   "./",
   "index.html",
   "manifest.webmanifest",
   "css/styles.css",
   "assets/fonts/NotoNaskhArabic-Variable.ttf",
+  "assets/fonts/Outfit-Variable.ttf",
   "css/game-ui.css",
   "css/game-world-v2.css",
   "js/game-data.js",

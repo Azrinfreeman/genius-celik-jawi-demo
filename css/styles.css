@@ -1,4 +1,11 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap');
+/* Bundled variable fonts (SIL OFL 1.1, see assets/fonts/OFL-*.txt). No webfont CDN. */
+@font-face {
+  font-family: "Outfit";
+  src: url("../assets/fonts/Outfit-Variable.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
 
 /* Bundled full variable font: all Jawi glyphs and joining tables, SIL OFL 1.1. */
 @font-face {
