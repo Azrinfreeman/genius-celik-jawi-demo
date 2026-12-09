@@ -238,8 +238,20 @@
 
   function save(saveData) {
     const normalized = normalizeSave(saveData);
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(normalized));
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(normalized));
+      storageBlocked = false;
+    } catch (error) {
+      // Blocked (iframe/tracking prevention/private mode) or full: keep playing in memory.
+      if (!storageBlocked) console.warn("Storage unavailable; progress will not be saved.", error);
+      storageBlocked = true;
+    }
     return normalized;
+  }
+
+  let storageBlocked = false;
+  function isStorageBlocked() {
+    return storageBlocked;
   }
 
   function addProfile(saveData, name) {
@@ -382,6 +394,7 @@
     load,
     save,
     addProfile,
+    isStorageBlocked,
     getActiveProfile,
     completeStage,
     recordStars,

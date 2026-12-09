@@ -777,9 +777,24 @@
     render();
   }
 
+  function showStorageNotice() {
+    if (document.getElementById("storageNotice")) return;
+    const en = saveData.settings && saveData.settings.language === "en";
+    const note = document.createElement("div");
+    note.id = "storageNotice";
+    note.setAttribute("role", "status");
+    note.style.cssText = "position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:9999;max-width:min(92vw,560px);padding:10px 16px;border-radius:14px;background:#fff8e1;color:#3b2f4a;font:600 0.95rem Outfit,sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.25);cursor:pointer";
+    note.textContent = en
+      ? "Progress can't be saved in this window (browser storage is blocked). Open the game in its own tab to keep progress."
+      : "Kemajuan tidak dapat disimpan dalam tetingkap ini (storan pelayar disekat). Buka permainan dalam tab sendiri untuk simpan kemajuan.";
+    note.addEventListener("click", () => note.remove());
+    document.body.appendChild(note);
+  }
+
   function persist() {
     GameStorage.markActivity(saveData);
     saveData = GameStorage.save(saveData);
+    if (GameStorage.isStorageBlocked()) showStorageNotice();
     updatePreloadedAudioVolume();
     updateMusicVolume();
   }
