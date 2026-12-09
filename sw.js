@@ -1,6 +1,6 @@
 // Offline support for the web build (not used inside the Android APK).
 // The app shell is pre-cached; images and voices are cached the first time they play.
-const CACHE = "genius-jawi-v9";
+const CACHE = "genius-jawi-v10";
 const APP_SHELL = [
   "./",
   "index.html",

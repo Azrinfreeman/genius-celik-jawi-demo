@@ -7377,6 +7377,16 @@ const groupOptions = ['all', ...groups].map((group) => '<option value="' + escap
     }
   });
   app.addEventListener("submit", handleSubmit);
+  // Sandboxed iframes without `allow-forms` block native form submission before the
+  // submit event fires. Handle our own forms from the submit button click instead.
+  app.addEventListener("click", (event) => {
+    const button = event.target.closest && event.target.closest('button[type="submit"]');
+    const form = button && button.form;
+    if (!form || !app.contains(form) || (form.id !== "profileForm" && form.id !== "storyWorkshopForm")) return;
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    handleSubmit({ target: form, preventDefault() {} });
+  }, true);
   render();
 
   let liveLeaderboardRows = null;
